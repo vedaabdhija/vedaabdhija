@@ -1,5 +1,20 @@
-# 💫 About Me:
-🔭 I’m currently working on Developing smart full-stack solutions and strengthening application security.<br>👯 I’m looking to collaborate on  Open-source cybersecurity tools, penetration testing frameworks, or AI-driven security projects.<br>🤝 I’m looking for help with Mastering advanced Large Language Model (LLM) fine-tuning and deployment optimization.<br>🌱 I’m currently learning Next-gen AI agent systems and ethical hacking techniques.<br>💬 Ask me about Python development, building web applications, and fundamental network security.<br>⚡ Fun fact I'm constantly analyzing the mechanics of psychological thriller plots when I'm not looking at code.
+## 👋 About Me
+
+I'm a 2026 Computer Science Engineering graduate focused on building practical software with Python, AI/ML, backend development, and cybersecurity.
+
+🔹 **Python Development** — Flask, Django, REST APIs, SQL and backend systems  
+🔹 **AI/ML** — TensorFlow, Keras, PyTorch, Scikit-learn and data-driven applications  
+🔹 **Cybersecurity** — Intrusion detection, network security and privacy-preserving systems  
+🔹 **Full Stack** — React, HTML/CSS, JavaScript and modern web development  
+🔹 **Currently exploring** — LLM applications, AI agents, RAG and secure AI systems
+
+### 🚀 What I Build
+
+I enjoy turning real-world problems into working software, from institutional web applications to AI-driven cybersecurity systems.
+
+My projects include **SimDESC**, a privacy-preserving intrusion detection system for encrypted traffic, and Python/Flask applications developed around real institutional use cases.
+
+I'm currently looking for opportunities where I can contribute as a **Python Developer, Backend Developer, AI/ML Engineer, or Cybersecurity Engineer** while continuing to grow as a software engineer.
 
 
 ## 🌐 Socials:
