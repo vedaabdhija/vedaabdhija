@@ -21,7 +21,6 @@ I'm currently looking for opportunities where I can contribute as a **Python Dev
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_veda_abdhija) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/veda-abdhija-koka-358a992b5) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vedaabdhija.0709@gmail.com) 
 
 # 💻 Tech Stack:
-## 💻 Tech Stack
 
 ### 🐍 Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
